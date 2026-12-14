@@ -1,5 +1,13 @@
 [
   {
+    "id": "2026-12-14-free-workshop-how-to-evaluate-an-ai-agent-muse",
+    "title": "Free workshop: How to Evaluate an AI Agent (Muse)",
+    "date": "2026-12-14",
+    "preview": "“如果我们能教给人们一件事，那就是编写评估（evals）可能是最重要的事情。”——Mike Krieger（Anthropic 首席产品官）  编写评估正在成为工程师和产品经理（PM）的核心技能。事实上，它现在已经是 Anthropic、Meta 和 Google 面试流程的一部...",
+    "content": "“如果我们能教给人们一件事，那就是编写评估（evals）可能是最重要的事情。”——Mike Krieger（Anthropic 首席产品官）\n\n编写评估正在成为工程师和产品经理（PM）的核心技能。事实上，它现在已经是 Anthropic、Meta 和 Google 面试流程的一部分。但在如何培养这一技能方面，几乎没有什么正式的培训。\n\n我们将\n与 Salesforce 产品管理高级总监、畅销课程《AI Evals in Practice》的创建者 Manjeet Singh 一起，深入探讨如何构建 AI Agent（智能体）的评估体系。\n\n你将学到以下内容：\n✔️ 在测试 Agent 之前，如何定义成功与失败的标准\n✔️ 验证 Agent 实际做了什么，而不仅仅是它说了什么\n✔️ 确保你的评分器（grader）不会被貌似合理的答案所欺骗\n\n本次课程由 Salesforce 高级总监 Manjeet Singh 授课。Manjeet 领导着使大规模 AI Agent 具备生产就绪能力的产品，涵盖 Agent 评估、可观测性（observability）和自动优化。他在初创企业和大型企业拥有超过 25 年的工程师和 AI 产品领导者经验。\n\n***\n\n### 要点总结\n\n1. **编写评估至关重要**：编写评估（Evals）已成为现代软件工程师和产品经理的核心技能，并被各大顶尖科技公司（如 Anthropic、Meta、Google）纳入面试考察范围。\n2. **定义明确的成败标准**：在开始测试 AI Agent 之前，必须首先清晰地定义什么是“成功”、什么是“失败”。\n3. **关注实际行动而非表面言辞**：在评估 Agent 时，不仅要验证其生成的结果或文本，更要验证它底层实际执行了什么操作（即“做了什么”而非“说了什么”）。\n4. **防范评分器欺骗**：设计评估和评分机制时，需确保评分器（Grader）具备足够的鲁棒性，不会被表面上有说服力但实际错误的答案所迷惑。\n5. **生产就绪的关键要素**：要让大模型 Agent 达到生产环境标准，评估、可观测性和自动优化是不可或缺的三大支柱。\n\n### 你可以从这篇文章学到什么\n\n作为一名具备几年经验的后端或系统设计工程师，随着越来越多系统集成大语言模型（LLM）和 AI Agent，传统的软件测试方法（如传统的单元测试和断言）往往无法应对非确定性的 AI 输出。\n\n通过了解和学习 AI Agent 的评估体系（Evals），你可以：\n- **建立非确定性系统的测试范式**：学习如何为行为动态变化的分布式/AI 系统编写可靠的、可重复的评估方案。\n- **提升系统的可观测性与可靠性**：在设计包含 Agent 的复杂工作流时，引入类似于指标监控和行为审计的机制，确保 Agent 的每一步操作都可追溯、可验证。\n- **优化工程决策**：在架构设计阶段就将“评估与验证”纳入考量，避免 AI 应用在上线后出现“幻觉”或偏离预期的业务逻辑，从而保障核心业务的稳定性。",
+    "url": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an"
+  },
+  {
     "id": "2026-12-13-ep236-9-popular-mcp-servers-every-engineer-should-know",
     "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
     "date": "2026-12-13",
